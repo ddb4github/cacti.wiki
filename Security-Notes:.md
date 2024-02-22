@@ -13,5 +13,6 @@
    * Web: https://launchpad.net/ubuntu/+source/php-gettext
    * git clone https://git.launchpad.net/ubuntu/+source/php-gettext
    * Download/Install-able from Ubuntu pool universe channel
-4. Another fixing for CVE-2016-6175:
-   * https://github.com/NagVis/nagvis/commit/4fe8672a5aec3467da72b5852ca6d283c15adb53
+4. Another topic for CVE-2016-6175:
+   * Bug Report: https://bugs.launchpad.net/php-gettext/+bug/1606184
+   * Fixing: https://github.com/NagVis/nagvis/commit/4fe8672a5aec3467da72b5852ca6d283c15adb53
